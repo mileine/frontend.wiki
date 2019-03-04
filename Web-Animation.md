@@ -1,4 +1,4 @@
-# Animations for Web
+# Web Animation
 A collection of resources about using animation to improve the UX/UI in projects for web.
 
 # Talks
