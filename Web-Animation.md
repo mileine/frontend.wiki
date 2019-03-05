@@ -1,9 +1,9 @@
 # Web Animation
 A collection of resources about using animation to improve the UX/UI in projects for web.:sparkles::sparkles::sparkles:
 
-# Talks
+## Talks
 
-## Get Started
+### Get Started
 
 These talks might help people who's interested in web animation by providing answers to questions such as:
 * Why should one use animation for web?
@@ -15,11 +15,12 @@ These talks might help people who's interested in web animation by providing ans
 |---------|---------|:----:|
 |[Sarah Drasner - Creativity in Programming for Fun and Profit](https://youtu.be/HVtYasAhsY0)|- How experiencing *flow state* during creative programming can improve your mood, other areas of your life, and even people around you.|[view](https://slides.com/sdrasner/creativecode#/)|
 |[SVG can do that?! - talk by Sarah Drasner](https://www.youtube.com/watch?v=4laPOtTRteI)|- Mind-blowing examples of SVG animations for web|[view](https://slides.com/sdrasner/svg-can-do-that#/)|
+|[Choose Your Animation Adventure - Val Head](https://www.youtube.com/watch?v=t6gJG_UehZ4&t=9s)- Reflections how one can animate sth on screen: CSS, JS, SVG, Web Animation API |[view](https://pt.slideshare.net/valhead/choosing-your-animation-adventure-generate-nyc-2018)<br>- The world of animation illustration|
 |[Sarah Drasner on The future of web animation • ColdFront 2018](https://www.youtube.com/watch?v=qdlL9Z8PdIo)|- Insights about possibilities of usage of AR in web<br>- Amazing examples of animation for web|-|
 |[Storytelling in JavaScript – Sarah Drasner – btconfDUS2017](https://youtu.be/buTHx1iBfdg)|- Examples of websites that presented the information in a completely different and effective way using animation and storytelling|[view](https://slides.com/sdrasner/storytelling-js#/)|
 |[Designing Meaningful Animation - Val Head - btconfDUS 2016](https://www.youtube.com/watch?v=OqvQhZ0bTYY)|-Example using a modal with animations in CSS and and the 12 principles of animation aplied.<br>-Debugging CSS animation on browser|[view](https://pt.slideshare.net/valhead/designing-meaningful-animation)|
 
-## Vue.JS
+### Vue.JS
 
 |Talk|Slides|
 |---------|:----:|
@@ -27,4 +28,7 @@ These talks might help people who's interested in web animation by providing ans
 |[Sarah Drasner - Animating Vue How capable and elegant is Vue js in terms of animation](https://youtu.be/LLnVLjpY6gE)|[view](http://slides.com/sdrasner/animating-vue-f17#/4)|
 |[Sarah Drasner - Animating Vue - VueConf 2017](https://youtu.be/gJDyhmL9O_E)|[view](http://slides.com/sdrasner/animating-vue-17#/)|
 
+## Books
+* [Designing Interface Animation - by Val Head](https://rosenfeldmedia.com/books/designing-interface-animation/)
+* [SVG Animations: From Common UX Implementations to Complex Responsive Animation - Sarah Drasner](https://www.amazon.com/SVG-Animations-Implementations-Responsive-Animation/dp/1491939702)
  
