@@ -1,7 +1,16 @@
 # Web Animation
-A collection of resources about using animation to improve the UX/UI in projects for web.
+A collection of resources about using animation to improve the UX/UI in projects for web.:sparkles::sparkles::sparkles:
 
 # Talks
+
+## Get Started
+
+These talks might help people who's interested in web animation by providing answers to questions such as:
+* Why should one use animation for web?
+* How can one use creative programming for improving productivity on daily tasks?
+* What are the basics to get started?
+* Could you show me an example?   
+
 |Talk|Highlights|Slides|
 |---------|---------|:----:|
 |[Sarah Drasner - Creativity in Programming for Fun and Profit](https://youtu.be/HVtYasAhsY0)|- How experiencing *flow state* during creative programming can improve your mood, other areas of your life, and even people around you.|[view](https://slides.com/sdrasner/creativecode#/)|
@@ -10,6 +19,12 @@ A collection of resources about using animation to improve the UX/UI in projects
 |[Storytelling in JavaScript – Sarah Drasner – btconfDUS2017](https://youtu.be/buTHx1iBfdg)|- Examples of websites that presented the information in a completely different and effective way using animation and storytelling|[view](https://slides.com/sdrasner/storytelling-js#/)|
 |[Designing Meaningful Animation - Val Head - btconfDUS 2016](https://www.youtube.com/watch?v=OqvQhZ0bTYY)|-Example using a modal with animations in CSS and and the 12 principles of animation aplied.<br>-Debugging CSS animation on browser|[view](https://pt.slideshare.net/valhead/designing-meaningful-animation)|
 
+## Vue.JS
 
+|Talk|Slides|
+|---------|:----:|
+|[Sarah Drasner - Next-level Vue Animations : Vue Fes Japan 2018](https://youtu.be/d83Pyi_J1b0)|[view](https://slides.com/sdrasner/vuefes-japan#/)|
+|[Sarah Drasner - Animating Vue How capable and elegant is Vue js in terms of animation](https://youtu.be/LLnVLjpY6gE)|[view](http://slides.com/sdrasner/animating-vue-f17#/4)|
+|[Sarah Drasner - Animating Vue - VueConf 2017](https://youtu.be/gJDyhmL9O_E)|[view](http://slides.com/sdrasner/animating-vue-17#/)|
 
  
