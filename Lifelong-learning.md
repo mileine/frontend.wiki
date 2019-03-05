@@ -1,0 +1,3 @@
+|Article|Hightlights| Quotes|
+|-------|-----------|-------|
+|[Learning to Learn](https://css-tricks.com/learning-to-learn/)|- An example of how to structure and plan one's learning on a given technology.<br>- Insights on the importance of practice based on the book [Cognitive Load Theory](https://www.amazon.com/Cognitive-Explorations-Instructional-Performance-Technologies/dp/144198125X/). |*"the single most valuable skill you can possess to remain employable over time is learning how to learn"*<br><br>*"learning is hard, and it's humbling"*|
