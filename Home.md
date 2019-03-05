@@ -1,4 +1,4 @@
-# Front-End Resources Wiki
+# Front-End - Wiki
 
 Hi, there! 🙋🏻
 
