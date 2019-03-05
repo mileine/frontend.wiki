@@ -19,7 +19,12 @@ These talks might help people who's interested in web animation by providing ans
 |[Storytelling in JavaScript – Sarah Drasner – btconfDUS2017](https://youtu.be/buTHx1iBfdg)|- Examples of websites that presented the information in a completely different and effective way using animation and storytelling|[view](https://slides.com/sdrasner/storytelling-js#/)|
 |[Designing Meaningful Animation - Val Head - btconfDUS 2016](https://www.youtube.com/watch?v=OqvQhZ0bTYY)|-Example using a modal with animations in CSS and and the 12 principles of animation aplied.<br>-Debugging CSS animation on browser|[view](https://pt.slideshare.net/valhead/designing-meaningful-animation)|
 
-### Vue.JS
+### Plan for it
+|Talk|Highlights|Slides|
+|---------|--------|:----:|
+|[Motion In Design Systems – Val Head](https://youtu.be/Itsg48crOjM)|- Animations should be part of the process of design (not sth to be thought about when the product is done!)<br>- How to think about and plan the animation |[view](https://pt.slideshare.net/valhead/animation-in-design-systems-and-process-val-head)|
+
+### Try it with Vue.JS
 
 |Talk|Slides|
 |---------|:----:|
