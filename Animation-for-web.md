@@ -32,6 +32,9 @@ These talks might help people who's interested in web animation by providing ans
 |[Sarah Drasner - Animating Vue How capable and elegant is Vue js in terms of animation](https://youtu.be/LLnVLjpY6gE)|[view](http://slides.com/sdrasner/animating-vue-f17#/4)|
 |[Sarah Drasner - Animating Vue - VueConf 2017](https://youtu.be/gJDyhmL9O_E)|[view](http://slides.com/sdrasner/animating-vue-17#/)|
 
+## Tutorials
+* [CSS Animation Tutorial](https://youtu.be/jgw82b5Y2MU)
+
 ## Books
 * [Designing Interface Animation - by Val Head](https://rosenfeldmedia.com/books/designing-interface-animation/)
 * [SVG Animations: From Common UX Implementations to Complex Responsive Animation - Sarah Drasner](https://www.amazon.com/SVG-Animations-Implementations-Responsive-Animation/dp/1491939702)
