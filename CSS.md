@@ -2,6 +2,11 @@
 
 ## Keep it organized
 
+### Techniques
+
+* [SMACSS](https://smacss.com/)
+* [BEM](http://getbem.com/introduction/)
+
 ### Talks
 
 |Talk|Slides|
@@ -14,3 +19,4 @@
 |Article| Published in|
 |-------|:-----------:|
 | [How to Organize Your CSS with a Modular Architecture (OOCSS, BEM, SMACSS)](https://snipcart.com/blog/organize-css-modular-architecture)|2018|
+|[Methods to Organize CSS](https://css-tricks.com/methods-organize-css/)|2017|
