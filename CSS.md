@@ -1,5 +1,3 @@
-# CSS
-
 ## Keep it organized
 
 ### Techniques
