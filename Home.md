@@ -1,4 +1,4 @@
-# Front-End - Wiki
+# Front-End
 
 > _**"the single most valuable skill you can possess to remain employable over time is learning how to learn"**_
 
