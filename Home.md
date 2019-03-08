@@ -3,7 +3,7 @@
 > _**"the single most valuable skill you can possess to remain employable over time is learning how to learn"**_
 
 > _**"learning is hard, and it's humbling"**_
-> (Sarah Drasner)
+> ([_Learning to learn_, by Sarah Drasner](https://css-tricks.com/learning-to-learn/))
 
 Hi, there! 🙋🏻
 
