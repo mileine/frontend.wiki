@@ -18,4 +18,4 @@ My favorite topics related to Front-End Development are:
 * Design
 * Modern (for me they are!) JS frameworks
 
-So, here we are. And this wiki is my collection of references for learning about Front-End Development. :blush:
+And this wiki is my collection of references for learning about Front-End Development. :blush:
