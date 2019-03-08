@@ -1,4 +1,4 @@
-A collection of resources about using animation to improve the UX/UI in projects for web.:sparkles::sparkles::sparkles:
+A collection of resources about using animation to improve the UX/UI in projects for web.
 
 ## Talks
 
